@@ -17,6 +17,8 @@ func main() {
 
 	fmt.Println("Servidor escutando na porta 8080...")
 
+	go StartBroadcast()
+
 	for {
 		conn, err := listener.Accept()
 		if err != nil {
